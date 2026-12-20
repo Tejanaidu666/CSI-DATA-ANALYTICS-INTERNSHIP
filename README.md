@@ -47,3 +47,9 @@ The project report is available in this repository.
 Author
 
 Mekala Teja Pavan Ganesh
+
+## Internship Certificate
+
+Successfully completed a one-month internship in Data Analytics with Power BI at Computer Society of India (CSI), Hyderabad Chapter.
+
+[View CSI Internship Certificate](Certificates/CSI%20CERTIFICATE%206.pdf)
